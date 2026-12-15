@@ -1,27 +1,20 @@
 # Table of contents
 
-* [Welcome](README.md)
+* [Giới thiệu & Link truy cập nhanh](README.md)
 
-## Getting Started
+## Thao tác cơ bản
 
-* [Getting started](getting-started/getting-started.md)
-* [Quickstart](getting-started/quickstart.md)
-* [Your first project](getting-started/your-first-project.md)
+* [1. Đăng nhập hệ thống FoxiaChat](01-dang-nhap.md)
+* [2. Màn hình Danh sách trang](02-danh-sach-trang.md)
+* [3. Đổi mật khẩu & Quản lý thông tin tài khoản](03-doi-mat-khau.md)
+* [4. Đổi tên hiển thị Zalo, Tạo nhóm & Kết bạn khách hàng mới](04-cau-hinh-nen-tang-zalo.md)
 
-## Core concepts
+## Tư vấn & Chăm sóc khách hàng
 
-* [Core concepts](core-concepts/core-concepts.md)
-* [Workspaces and projects](core-concepts/workspaces-and-projects.md)
-* [Permissions](core-concepts/permissions.md)
+* [5. Màn hình Live Chat & Thanh công cụ lọc tin nhắn](05-live-chat-va-bo-loc.md)
+* [6. Tra cứu nhanh Khách hàng cũ & Danh sách nhóm](06-quan-ly-khach-hang-va-nhom.md)
+* [7. Bật Thông báo tin nhắn mới & Nhận cuộc gọi Zalo](07-bat-thong-bao-va-cuoc-goi.md)
 
-## Guides
+## Quy tắc & Hỗ trợ
 
-* [Guides](guides/guides.md)
-* [Custom domains](guides/custom-domains.md)
-* [Automations](guides/automations.md)
-
-## Reference
-
-* [Reference](reference/reference.md)
-* [Configuration](reference/configuration.md)
-* [Glossary](reference/glossary.md)
+* [8. Quy tắc vận hành, Câu hỏi thường gặp & Đầu mối hỗ trợ](08-luu-y-va-ho-tro.md)

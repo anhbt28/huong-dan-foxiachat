@@ -1,30 +1,34 @@
+# Cẩm nang Hướng dẫn Sử dụng FoxiaChat
+
+**Tài liệu hướng dẫn vận hành dành cho Đội ngũ Kinh doanh (Sales) — VietinBank Gold & Jewellery (VGJ)**
+
+Chào mừng Anh/Chị đến với cẩm nang hướng dẫn sử dụng hệ thống quản lý hội thoại tập trung **FoxiaChat** (`vgj`). Tài liệu này giúp Anh/Chị nắm vững các thao tác thiết yếu hàng ngày và các mẹo làm việc nhanh để tiếp nhận, tư vấn và chăm sóc khách hàng trên Zalo công ty hiệu quả nhất.
+
 ---
-description: >-
-  Everything you need to build, deploy, and manage your projects on the
-  platform.
-icon: hand-wave
+
+## Thông tin truy cập nhanh
+
+| Hạng mục | Đường dẫn / Thông tin |
+| :--- | :--- |
+| **Link đăng nhập Web (điền sẵn mã `vgj`)** | https://chat.foxia.vn/signin?system=vgj |
+| **Mã hệ thống** | `vgj` |
+| **Ứng dụng Android (Google Play)** | [Tải FoxiaChat trên Google Play](https://play.google.com/store/apps/details?id=vn.zsolution.solchat) |
+| **Ứng dụng iOS (App Store)** | [Tải FoxiaChat trên App Store](https://apps.apple.com/vn/app/foxiachat/id6745542602?l=vi) |
+
 ---
 
-# Welcome
+## Lộ trình 7 bước làm chủ FoxiaChat cho Sale mới
 
-Welcome to the platform. These docs cover everything from your first project to advanced workflows — pick a starting point below or ask the Assistant to jump straight to what you need.
+1. **[Đăng nhập hệ thống](01-dang-nhap.md):** Đăng nhập đúng cổng `vgj` trên máy tính & điện thoại.
+2. **[Màn hình Danh sách trang](02-danh-sach-trang.md):** Kiểm tra trạng thái **`Đang kết nối`** và mở trang Zalo được phân quyền.
+3. **[Đổi mật khẩu & Thông tin tài khoản](03-doi-mat-khau.md):** Đổi mật khẩu bảo mật lần đầu *(giữ nguyên Tên đăng nhập để lên báo cáo tháng)*.
+4. **[Cấu hình Zalo, Tạo nhóm & Kết bạn mới](04-cau-hinh-nen-tang-zalo.md):** Tìm SĐT kết bạn khách mới, duyệt lời mời kết bạn, tạo nhóm và đổi tên hiển thị.
+5. **[Live Chat & Thanh công cụ lọc tin nhắn](05-live-chat-va-bo-loc.md):** Nhắn tin, gửi nhóm ảnh sản phẩm, gọi điện Zalo và dùng 13 nút lọc chống sót khách.
+6. **[Tra cứu Khách hàng cũ & Danh sách nhóm](06-quan-ly-khach-hang-va-nhom.md):** Lọc nhanh tệp khách cũ theo Thẻ phân loại, SĐT, Tên để chăm sóc lại.
+7. **[Bật Thông báo tin nhắn & Cuộc gọi Zalo](07-bat-thong-bao-va-cuoc-goi.md):** Kích hoạt chuông báo tin nhắn mới và nhận cuộc gọi Zalo trên máy tính.
+8. **[Quy tắc vận hành & Liên hệ hỗ trợ CNTT](08-luu-y-va-ho-tro.md):** Giải đáp nhanh khi gặp cảnh báo từ cấm, mất kết nối và đầu mối hỗ trợ kỹ thuật.
 
-<button type="button" class="button primary" data-action="ask" data-icon="gitbook-assistant">Ask a question…</button>
-
-<button type="button" class="button secondary" data-action="ask" data-query="How do I deploy my first project" data-icon="rocket-launch">Deploy your first project</button><button type="button" class="button secondary" data-action="ask" data-query="How do I set up a custom domain" data-icon="globe">Set up a custom domain</button><button type="button" class="button secondary" data-action="ask" data-query="How do I invite my team" data-icon="user-group">Invite your team</button>
-
-***
-
-{% hint style="success" icon="sparkles" %}
-**New: scheduled deploys and team-level audit logs.** Schedule deploys for any future date and review every action taken in your workspace.
-
-<a href="https://app.gitbook.com/s/WbrnBGwzj2kIOUIG2yIX/" class="button secondary">See what's new</a>
-{% endhint %}
-
-## Where to start
-
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h4><i class="fa-rocket-launch" style="color:$primary;">:rocket-launch:</i></h4></td><td><h4>Getting started</h4></td><td>Set up your account and ship your first project in minutes.</td><td><a href="getting-started/getting-started.md">getting-started.md</a></td></tr><tr><td><h4><i class="fa-book" style="color:$primary;">:book:</i></h4></td><td><h4>Core concepts</h4></td><td>Understand workspaces, projects, and how permissions work.</td><td><a href="core-concepts/core-concepts.md">core-concepts.md</a></td></tr><tr><td><h4><i class="fa-graduation-cap" style="color:$primary;">:graduation-cap:</i></h4></td><td><h4>Guides</h4></td><td>Walkthroughs for common tasks like custom domains and automations.</td><td><a href="guides/guides.md">guides.md</a></td></tr><tr><td><h4><i class="fa-book-open" style="color:$primary;">:book-open:</i></h4></td><td><h4>Reference</h4></td><td>Detailed configuration options, limits, and terminology.</td><td><a href="reference/reference.md">reference.md</a></td></tr></tbody></table>
-
-## Popular tasks
-
-<table data-view="cards"><thead><tr><th></th><th data-type="content-ref"></th><th data-type="content-ref"></th><th data-type="content-ref"></th></tr></thead><tbody><tr><td><h4>For builders</h4></td><td><a href="getting-started/quickstart.md">quickstart.md</a></td><td><a href="getting-started/your-first-project.md">your-first-project.md</a></td><td><a href="guides/custom-domains.md">custom-domains.md</a></td></tr><tr><td><h4>For admins</h4></td><td><a href="core-concepts/permissions.md">permissions.md</a></td><td><a href="reference/configuration.md">configuration.md</a></td><td><a href="core-concepts/workspaces-and-projects.md">workspaces-and-projects.md</a></td></tr><tr><td><h4>For developers</h4></td><td><a href="guides/automations.md">automations.md</a></td><td><a href="reference/glossary.md">glossary.md</a></td><td><a href="reference/configuration.md">configuration.md</a></td></tr></tbody></table>
+> **3 NGUYÊN TẮC VÀNG KHI SỬ DỤNG:**
+> 1. **Tuyệt đối không đăng nhập Zalo công ty trên Zalo Web** để tránh xung đột làm ngắt kết nối với FoxiaChat.
+> 2. **Không tự ý đổi `Tên đăng nhập`** trong phần Thông tin tài khoản.
+> 3. **Luôn bật bộ lọc `Chưa trả lời`** trước khi kết thúc ca trực để đảm bảo không bỏ sót khách hàng.
