@@ -9,5 +9,6 @@
   * [5. Live Chat & Bộ lọc tin nhắn](05-live-chat-va-bo-loc.md)
   * [6. Tra cứu Khách hàng & Nhóm](06-quan-ly-khach-hang-va-nhom.md)
   * [7. Bật Thông báo & Cuộc gọi Zalo](07-bat-thong-bao-va-cuoc-goi.md)
+  * [8. Mẫu Thẻ khách hàng](08-mau-the-khach-hang.md)
 * **Trợ giúp**
-  * [8. Lưu ý vận hành & Hỗ trợ CNTT](08-luu-y-va-ho-tro.md)
+  * [9. Lưu ý vận hành & Hỗ trợ CNTT](09-luu-y-va-ho-tro.md)

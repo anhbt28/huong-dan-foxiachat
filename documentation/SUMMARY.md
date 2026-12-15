@@ -14,7 +14,8 @@
 * [5. Màn hình Live Chat & Thanh công cụ lọc tin nhắn](05-live-chat-va-bo-loc.md)
 * [6. Tra cứu nhanh Khách hàng cũ & Danh sách nhóm](06-quan-ly-khach-hang-va-nhom.md)
 * [7. Bật Thông báo tin nhắn mới & Nhận cuộc gọi Zalo](07-bat-thong-bao-va-cuoc-goi.md)
+* [8. Mẫu Thẻ khách hàng & Tự động gắn thẻ](08-mau-the-khach-hang.md)
 
 ## Quy tắc & Hỗ trợ
 
-* [8. Quy tắc vận hành, Câu hỏi thường gặp & Đầu mối hỗ trợ](08-luu-y-va-ho-tro.md)
+* [9. Quy tắc vận hành, Câu hỏi thường gặp & Đầu mối hỗ trợ](09-luu-y-va-ho-tro.md)

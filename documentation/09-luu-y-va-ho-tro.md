@@ -1,10 +1,10 @@
-# 8. Quy tắc vận hành, Câu hỏi thường gặp & Đầu mối hỗ trợ
+# 9. Quy tắc vận hành, Câu hỏi thường gặp & Đầu mối hỗ trợ
 
 Trong quá trình sử dụng hàng ngày, nếu gặp các thông báo hoặc tình huống dưới đây, Anh/Chị xử lý nhanh theo hướng dẫn sau:
 
 ---
 
-## 8.1. Các tình huống thường gặp khi chat với khách
+## 9.1. Các tình huống thường gặp khi chat với khách
 
 ### 1. Bấm gửi tin nhắn nhưng hệ thống chặn và báo có "Từ cấm / Từ nhạy cảm"?
 * **Nguyên nhân:** Để tuân thủ quy chuẩn giao tiếp ngành Vàng bạc đá quý & Ngân hàng của VGJ, hệ thống tự động chặn các tin nhắn chứa từ ngữ không chuẩn mực hoặc các cụm từ nhạy cảm (ví dụ: yêu cầu khách chuyển khoản vào tài khoản cá nhân, giao dịch không hóa đơn, cam kết đầu tư lướt sóng...).
@@ -23,7 +23,7 @@ Trong quá trình sử dụng hàng ngày, nếu gặp các thông báo hoặc t
 
 ---
 
-## 8.2. Đầu mối hỗ trợ kỹ thuật (Phòng KHTH & CNTT — VGJ)
+## 9.2. Đầu mối hỗ trợ kỹ thuật (Phòng KHTH & CNTT — VGJ)
 
 Trong suốt quá trình vận hành, nếu cần cấp lại mật khẩu, hỗ trợ kết nối Zalo hoặc giải đáp vướng mắc trên FoxiaChat, Anh/Chị vui lòng liên hệ:
 
