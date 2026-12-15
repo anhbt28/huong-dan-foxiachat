@@ -1,4 +1,4 @@
-# Cẩm nang Hướng dẫn Sử dụng FoxiaChat
+# VietinbankGold x FoxiaChat
 
 **Tài liệu hướng dẫn vận hành dành cho Đội ngũ Kinh doanh (Sales) — VietinBank Gold & Jewellery (VGJ)**
 
