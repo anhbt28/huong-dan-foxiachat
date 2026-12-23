@@ -11,10 +11,10 @@ Mặc định khi mới liên kết trang Zalo lên hệ thống, hai tính năn
 >
 > 1. Tạm thời **đăng nhập tài khoản Zalo công ty vào ứng dụng Zalo PC** trên máy tính.
 > 2. **Thực hiện một cuộc gọi thoại bình thường** trên Zalo PC (có thể gọi cho khách hàng hoặc gọi thử cho đồng nghiệp / Zalo cá nhân) để kích hoạt tính năng gọi thoại trên Zalo.
-> 3. **Đăng xuất tài khoản Zalo công ty khỏi Zalo PC** ngay sau khi hoàn tất cuộc gọi kích hoạt *(để tránh xung đột kết nối với FoxiaChat)*.
+> 3. Có thể **đăng xuất tài khoản Zalo công ty khỏi Zalo PC** sau khi hoàn tất cuộc gọi kích hoạt *(FoxiaChat và Zalo PC vẫn có thể sử dụng song song, tuy nhiên khuyến nghị ưu tiên sử dụng trên FoxiaChat để quản lý hội thoại tập trung)*.
 > 4. Quay lại **FoxiaChat** để tiếp tục bật công tắc ở các bước bên dưới.
 >
-> *(Chỉ cần thực hiện thao tác này **một lần duy nhất** khi mới kích hoạt tài khoản; các lần sử dụng sau **không** đăng nhập Zalo công ty trên Zalo PC/Zalo Web nữa).*
+> *(Chỉ cần thực hiện thao tác kích hoạt gọi thoại này **một lần duy nhất** đối với tài khoản mới).*
 
 ---
 
